@@ -1,0 +1,16 @@
+type Book {
+    isbn: String
+    title: String
+    author: String
+    price: Float
+}
+
+type Query {
+    getBook(isbn: String!): Book
+    getBooks: [Book]
+}
+
+type Mutation {
+    addBook(isbn: String!, title: String!, author: String!, price: Float!): Book
+    deleteBook(isbn: String!): Boolean
+}
